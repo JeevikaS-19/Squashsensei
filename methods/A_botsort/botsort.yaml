@@ -1,0 +1,16 @@
+# Method A tracker config. Copy of ultralytics 8.4.254 cfg/trackers/botsort.yaml with the two changes the lead asked for:
+#   with_reid: True  (doc: appearance matching is off by default)  + model = external ReID encoder (yolo26n-reid.onnx)
+#   gmc_method: none (user decision: no camera-motion compensation)
+tracker_type: botsort
+track_high_thresh: 0.25
+track_low_thresh: 0.1
+new_track_thresh: 0.25
+track_buffer: 30
+match_thresh: 0.8
+fuse_score: True
+gmc_method: none
+proximity_thresh: 0.5
+appearance_thresh: 0.8
+with_reid: True
+model: models/yolo26n-reid.onnx   # path relative to this folder; resolved by run_method_a.py
+device: cpu

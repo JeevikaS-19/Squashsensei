@@ -1,0 +1,6 @@
+numpy
+opencv-python
+pillow
+pyyaml
+pytest
+# FFmpeg (the `ffmpeg` executable) must be on PATH, or set SQUASH_FFMPEG to its full path.

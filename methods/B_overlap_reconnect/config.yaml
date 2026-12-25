@@ -1,0 +1,30 @@
+# Method B thresholds (to be merged by the lead into configs/people.yaml -> method_B). Doc starting guesses; not tuned.
+method_B:
+  tracker:
+    size_weight: 0.002          # cost per px of box-height difference (same as shared.limit_to_two)
+  segments:
+    min_anchor_frames: 10       # clean runs shorter than this are too short to anchor an identity decision; treated as part of the overlap
+    anchor_frames: 8            # clean frames at each side of an overlap used for position/velocity/colour
+    post_pos_frames: 3          # first frames after the overlap averaged as "where the segment reappears"
+  motion:
+    max_speed_mps: 5.0          # cap on predicted displacement
+    trust_tau_s: 1.0            # trust weight w = 1 / (1 + gap_s / tau): prediction trusted less as the overlap lasts longer
+    dist_norm_m: 2.0            # distance (m) that counts as cost 1.0
+    dist_cap: 2.0               # per-player cost cap
+    weight: 1.0
+  colour:
+    weight: 1.0
+    hsv_bins: [8, 4, 4]
+    joint_conf: 0.30            # shoulder / hip joint score needed
+    torso_shrink: 0.15          # shrink the shoulder-hip rectangle by this fraction each side
+    min_torso_px: 40            # smaller crops are discarded
+    fallback_box_x: [0.25, 0.75]   # fallback torso when joints missing: upper-middle of the box
+    fallback_box_y: [0.20, 0.50]
+  decision:
+    uncertain_margin: 0.10      # totals within 10% of each other -> uncertain
+  in_overlap:
+    gate_m: 1.0                 # a detection inside an overlap must be within this of a track's last assigned position
+    clear_ratio: 1.5            # and the other assignment must cost at least this times more
+  reconnect:
+    frames: 45                  # overlap-free frames after an uncertain overlap before colour evidence is re-checked
+    step: 3

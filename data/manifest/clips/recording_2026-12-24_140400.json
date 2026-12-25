@@ -1,0 +1,94 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "recording_2026-12-24_140400",
+  "file": {
+    "path": "v1_clips/Recording 2026-12-24 140400.mp4",
+    "name": "Recording 2026-12-24 140400.mp4",
+    "size_bytes": 31958061,
+    "sha256": "95810f6ca82c3237fcf5cf2f4b9fdf5afb798a97a5bb3b99b3ea7a26e2419758"
+  },
+  "video": {
+    "width": 1428,
+    "height": 1172,
+    "coordinate_reference": "stored (decoded) pixel grid, origin top-left, unscaled, unrotated",
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "sar": [
+      1,
+      1
+    ],
+    "rotation_deg": null,
+    "frame_count": 1045,
+    "duration_s": 34.83333333333333,
+    "declared_fps": 30.0,
+    "measured_mean_fps": 30.000000000000004,
+    "is_constant_frame_rate": true,
+    "timestamp_source": "ffmpeg_pts",
+    "time_base": "1/30000",
+    "has_audio": true
+  },
+  "source": {
+    "url": "https://www.youtube.com/watch?v=mLOltd6lNhc",
+    "title": "Squash: ElShorbagy v Farag - Men's Final Roundup - Hong Kong Open 2018",
+    "channel": "SQUASHTV",
+    "acquisition_method": "screen_recording",
+    "accessed_date": "2026-12-24",
+    "original_time_range": null,
+    "notes": "URL supplied by user. MISMATCH TO VERIFY: the YouTube title says Hong Kong Open 2018, but the on-screen graphic in the clip reads '2018 ORACLE NetSuite Open, San Francisco, Finals'. Same players (ElShorbagy v Farag), possibly a different video or a roundup that reuses footage."
+  },
+  "camera": {
+    "position": "high_back",
+    "fixed": true,
+    "height_and_distance_notes": null,
+    "notes": "Set from contact-sheet inspection (Claude, 2026-12-24); confirm."
+  },
+  "clip": {
+    "type": "pro_match",
+    "num_players": 2,
+    "trimmed_no_cuts_or_replays": false,
+    "court_colour": null,
+    "ball_colour": null,
+    "notes": "Wide high-back view to frame 847, then cut to a close-up camera from frame 848 (t=28.27s). Windows taskbar visible in last frames. Set from contact-sheet inspection (Claude, 2026-12-24); confirm."
+  },
+  "usage": {
+    "permission_status": "unknown",
+    "research_use_only": true,
+    "may_redistribute_video": false,
+    "may_redistribute_frames": false,
+    "restrictions": null
+  },
+  "split": "unassigned",
+  "ingestion": {
+    "generated_at": "2026-12-24T09:03:03+00:00",
+    "tools": {
+      "opencv": "5.0.0",
+      "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "artifacts": {
+      "metadata_report": "outputs/recording_2026-12-24_140400/metadata_report.json",
+      "timestamps": "outputs/recording_2026-12-24_140400/timestamps.csv",
+      "frame_stats": "outputs/recording_2026-12-24_140400/frame_stats.csv",
+      "frames_dir": "outputs/recording_2026-12-24_140400/frames",
+      "frames_index": "outputs/recording_2026-12-24_140400/frames_index.csv",
+      "contact_sheet": "outputs/recording_2026-12-24_140400/contact_sheet.png",
+      "contact_sheet_map": "outputs/recording_2026-12-24_140400/contact_sheet.json"
+    },
+    "issue_counts": {
+      "error": 0,
+      "warning": 2,
+      "info": 2
+    },
+    "issue_codes": [
+      "DURATION_OUTSIDE_PLAN",
+      "LOW_FRAME_RATE_FOR_BALL",
+      "POSSIBLE_SCENE_CUT",
+      "REPEATED_FRAMES"
+    ]
+  },
+  "review": {
+    "needs_review": [
+      "usage.permission_status",
+      "source.url (verify)"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+# Phase 1 ingestion defaults. CLI flags override these.
+# None of these values change the source video; they only control what we
+# write out and which warnings we raise.
+
+frames:
+  every: 10            # keep every Nth decoded frame (by ORIGINAL frame index). 1 = all frames.
+  format: png          # png = lossless re-encode of the decoded pixels. jpg is lossy.
+  jpg_quality: 95
+
+contact_sheet:
+  tiles: 24            # evenly spaced across the clip
+  columns: 6
+  tile_width: 320      # display-only downscale; original frames are never resized
+
+timing:
+  vfr_tolerance: 0.05  # a frame interval deviating >5% from the median marks the clip as variable-rate
+  gap_factor: 1.5      # interval > 1.5 x median = a timing gap (dropped frame / stall)
+  burst_factor: 0.5    # interval < 0.5 x median = frames bunched together
+  fps_mismatch_tolerance: 0.01  # measured vs declared fps
+
+quality:
+  duplicate_diff_threshold: 0.02   # mean abs gray diff (0-255) below this = frame repeats the previous one
+  duplicate_ratio_warn: 0.05
+  scene_cut_diff_threshold: 20.0   # mean abs gray diff above this = possible cut/replay
+  analysis_width: 160              # analysis-only downscale; never written to disk
+
+expectations:        # from "Squash Sensei current plan": 10-30 s rallies
+  min_duration_s: 10
+  max_duration_s: 30
+  min_short_side_px: 720
+  low_fps_threshold: 50

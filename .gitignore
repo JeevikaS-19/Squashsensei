@@ -1,0 +1,36 @@
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# Large data stays out of Git (see claude_docs: "Keep large videos and datasets out of Git")
+v1_clips/
+outputs/
+SquashSenseiData/
+*.mp4
+*.mov
+*.mkv
+
+# graphify output
+graphify-out/
+
+# added for people-tracking work: never publish footage, frames, caches, weights, overlays
+methods/*/output/
+methods/*/models/
+**/label_cache/
+**/labels_review/
+*.onnx
+*.pt
+*.npz
+*.jpg
+*.jpeg
+*.png
+*.avi
+*.mov
+.pytest_cache/
+__pycache__/
+*.log
+cache2.log
+nohup.out
+graphify-out/

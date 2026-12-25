@@ -1,0 +1,91 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "recording_2026-12-24_141504",
+  "file": {
+    "path": "v1_clips/Recording 2026-12-24 141504.mp4",
+    "name": "Recording 2026-12-24 141504.mp4",
+    "size_bytes": 32144063,
+    "sha256": "c7a89070f1c55f9c716bf5e9cbedb30681b73036e073f53903a37783099d08bf"
+  },
+  "video": {
+    "width": 1732,
+    "height": 1150,
+    "coordinate_reference": "stored (decoded) pixel grid, origin top-left, unscaled, unrotated",
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "sar": [
+      1,
+      1
+    ],
+    "rotation_deg": null,
+    "frame_count": 885,
+    "duration_s": 29.5,
+    "declared_fps": 30.0,
+    "measured_mean_fps": 30.0,
+    "is_constant_frame_rate": true,
+    "timestamp_source": "ffmpeg_pts",
+    "time_base": "1/30000",
+    "has_audio": true
+  },
+  "source": {
+    "url": "https://www.youtube.com/watch?v=RN78Es4BSpk&t=849s",
+    "title": "Paul Coll v Mohamed ElShorbagy | PSA World Championship semi-final | FULL MATCH! | New Year Special",
+    "channel": "SQUASHTV",
+    "acquisition_method": "screen_recording",
+    "accessed_date": "2026-12-24",
+    "original_time_range": null,
+    "notes": "URL supplied by user (start offset t=849s). Matched to this clip by on-screen scoreboard (COLL v ELSHORBAGY); exact rally time within the video not recorded."
+  },
+  "camera": {
+    "position": "high_back",
+    "fixed": true,
+    "height_and_distance_notes": null,
+    "notes": "Set from contact-sheet inspection (Claude, 2026-12-24); confirm."
+  },
+  "clip": {
+    "type": "pro_match",
+    "num_players": 2,
+    "trimmed_no_cuts_or_replays": true,
+    "court_colour": null,
+    "ball_colour": null,
+    "notes": "Single wide high-back view throughout; no cut detected. Taskbar visible in last frame. Set from contact-sheet inspection (Claude, 2026-12-24); confirm."
+  },
+  "usage": {
+    "permission_status": "unknown",
+    "research_use_only": true,
+    "may_redistribute_video": false,
+    "may_redistribute_frames": false,
+    "restrictions": null
+  },
+  "split": "unassigned",
+  "ingestion": {
+    "generated_at": "2026-12-24T09:04:31+00:00",
+    "tools": {
+      "opencv": "5.0.0",
+      "ffmpeg": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+    },
+    "artifacts": {
+      "metadata_report": "outputs/recording_2026-12-24_141504/metadata_report.json",
+      "timestamps": "outputs/recording_2026-12-24_141504/timestamps.csv",
+      "frame_stats": "outputs/recording_2026-12-24_141504/frame_stats.csv",
+      "frames_dir": "outputs/recording_2026-12-24_141504/frames",
+      "frames_index": "outputs/recording_2026-12-24_141504/frames_index.csv",
+      "contact_sheet": "outputs/recording_2026-12-24_141504/contact_sheet.png",
+      "contact_sheet_map": "outputs/recording_2026-12-24_141504/contact_sheet.json"
+    },
+    "issue_counts": {
+      "error": 0,
+      "warning": 1,
+      "info": 1
+    },
+    "issue_codes": [
+      "LOW_FRAME_RATE_FOR_BALL",
+      "REPEATED_FRAMES"
+    ]
+  },
+  "review": {
+    "needs_review": [
+      "usage.permission_status"
+    ]
+  }
+}

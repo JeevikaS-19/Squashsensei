@@ -1,0 +1,28 @@
+# People-tracking config. EVERY threshold for every method lives here (rule 6 of "people tracking methods").
+# The numbers are the doc's starting guesses, NOT tested values. No tuning has been done on any clip.
+# Tuning rule from the doc: adjust on recording_2026-12-24_141318 only, then run the others unchanged.
+
+clips:
+  recording_2026-12-24_141504: {video: "v1_clips/Recording 2026-12-24 141504.mp4", frames: [0, 884]}     # all frames
+  recording_2026-12-24_141318: {video: "v1_clips/Recording 2026-12-24 141318.mp4", frames: [0, 792]}     # before the cut at 793
+  recording_2026-12-24_140400: {video: "v1_clips/Recording 2026-12-24 140400.mp4", frames: [0, 847]}     # before the cut at 848
+
+court: {width_m: 6.40, length_m: 9.75, margin_m: 0.30}
+
+pose:
+  model: "rtmpose-m Halpe-26 256x192 (rtmlib BodyWithFeet 'balanced' pose model)"   # chosen for CPU speed, not accuracy
+  min_box_height_px_for_pose: 150      # compute saver only: smaller boxes (spectators ~55 px) get no pose. NOT the player rule.
+  foot_joints: [15, 16, 20, 21, 22, 23, 24, 25]    # ankles, big toes, small toes, heels (Halpe-26 ids)
+  foot_conf: 0.30                      # a foot joint counts as seen above this score
+
+players: {max_players: 2}              # rule 4: at most two per frame
+
+overlap:
+  iou: 0.10                            # two player boxes sharing more than this IoU = overlap
+  merge_gap_frames: 5                  # overlap runs less than this far apart are merged
+
+# Each method owns ONE block below. Do not edit another method's block.
+method_A: {}
+method_B: {}
+method_C: {}
+method_D: {}

@@ -1,0 +1,16 @@
+# Method D thresholds (lead merges into people.yaml as method_D if wanted). Starting guesses, untuned.
+method_D:
+  first_frame_max_iou: 0.0
+  joint_conf: 0.30
+  min_joint_frac: 0.30
+  coincide_iou: 0.5
+  coincide_containment: 0.8
+  min_mask_px: 200
+
+# Who is A, per clip. 'left' = the player whose box is further left in the image at the first clean frame becomes A.
+# 'right' = the opposite. The script REFUSES to run a clip whose value is missing/null: the user must set it
+# after looking at that clip's first clean frame (run_method_d.py prints the frame number and boxes; or see notes.md).
+a_rule:
+  recording_2026-12-24_141504: left    # first clean frame = 0; left player (det 1) wears the black shirt = A (checked by eye on the frame)
+  recording_2026-12-24_141318: null    # UNSET: set to left or right before running
+  recording_2026-12-24_140400: null    # UNSET: set to left or right before running

@@ -1,0 +1,260 @@
+{
+  "schema_version": "1.0",
+  "clip_id": "recording_2026-12-24_141504",
+  "coordinate_system": {
+    "reference": "original_decoded_frame_pixels",
+    "origin": "top-left",
+    "width": 1732,
+    "height": 1150,
+    "point_meaning": "mid-hip"
+  },
+  "players": {
+    "A": {
+      "description": "black shirt (Coll)"
+    },
+    "B": {
+      "description": "blue shirt (ElShorbagy)"
+    }
+  },
+  "frames": [
+    {
+      "frame_index": 0,
+      "timestamp_s": 0.0,
+      "A": {
+        "x": 780.7,
+        "y": 731.9,
+        "status": "visible"
+      },
+      "B": {
+        "x": 1052.52,
+        "y": 769.07,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 59,
+      "timestamp_s": 1.966666667,
+      "A": {
+        "x": 1145.45,
+        "y": 851.55,
+        "status": "visible"
+      },
+      "B": {
+        "x": 905.0,
+        "y": 734.22,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 113,
+      "timestamp_s": 3.766666667,
+      "A": {
+        "x": 813.23,
+        "y": 756.29,
+        "status": "visible"
+      },
+      "B": {
+        "x": 1081.56,
+        "y": 749.32,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 144,
+      "timestamp_s": 4.8,
+      "A": {
+        "x": 835.3,
+        "y": 723.77,
+        "status": "visible"
+      },
+      "B": {
+        "x": 774.89,
+        "y": 714.47,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 158,
+      "timestamp_s": 5.266666667,
+      "B": {
+        "x": 583.22,
+        "y": 714.47,
+        "status": "visible"
+      },
+      "A": {
+        "x": 818.07,
+        "y": 717.44,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 194,
+      "timestamp_s": 6.466666667,
+      "A": {
+        "x": 579.74,
+        "y": 806.24,
+        "status": "visible"
+      },
+      "B": {
+        "x": 776.05,
+        "y": 672.66,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 233,
+      "timestamp_s": 7.766666667,
+      "A": {
+        "x": 735.4,
+        "y": 733.06,
+        "status": "visible"
+      },
+      "B": {
+        "x": 510.97,
+        "y": 838.98,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 264,
+      "timestamp_s": 8.8,
+      "A": {
+        "x": 558.01,
+        "y": 818.07,
+        "status": "visible"
+      },
+      "B": {
+        "x": 724.94,
+        "y": 738.87,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 308,
+      "timestamp_s": 10.266666667,
+      "A": {
+        "x": 830.65,
+        "y": 722.61,
+        "status": "visible"
+      },
+      "B": {
+        "x": 1122.22,
+        "y": 823.67,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 373,
+      "timestamp_s": 12.433333333,
+      "A": {
+        "x": 1056.01,
+        "y": 727.25,
+        "status": "visible"
+      },
+      "B": {
+        "x": 794.55,
+        "y": 832.44,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 447,
+      "timestamp_s": 14.9,
+      "A": {
+        "x": 457.77,
+        "y": 823.67,
+        "status": "visible"
+      },
+      "B": {
+        "x": 814.39,
+        "y": 697.05,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 514,
+      "timestamp_s": 17.133333333,
+      "B": {
+        "x": 491.36,
+        "y": 816.76,
+        "status": "visible"
+      },
+      "A": {
+        "x": 744.89,
+        "y": 726.59,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 572,
+      "timestamp_s": 19.066666667,
+      "A": {
+        "x": 539.08,
+        "y": 813.21,
+        "status": "visible"
+      },
+      "B": {
+        "x": 803.93,
+        "y": 721.44,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 622,
+      "timestamp_s": 20.733333333,
+      "A": {
+        "x": 723.98,
+        "y": 742.27,
+        "status": "visible"
+      },
+      "B": {
+        "x": 492.61,
+        "y": 843.41,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 665,
+      "timestamp_s": 22.166666667,
+      "A": {
+        "x": 571.61,
+        "y": 825.99,
+        "status": "visible"
+      },
+      "B": {
+        "x": 758.63,
+        "y": 755.13,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 769,
+      "timestamp_s": 25.633333333,
+      "A": {
+        "x": 1076.92,
+        "y": 871.29,
+        "status": "visible"
+      },
+      "B": {
+        "x": 845.75,
+        "y": 706.34,
+        "status": "visible"
+      }
+    },
+    {
+      "frame_index": 811,
+      "timestamp_s": 27.033333333,
+      "B": {
+        "x": 755.14,
+        "y": 659.88,
+        "status": "visible"
+      },
+      "A": {
+        "x": 887.57,
+        "y": 742.35,
+        "status": "visible"
+      }
+    }
+  ],
+  "hits": []
+}
